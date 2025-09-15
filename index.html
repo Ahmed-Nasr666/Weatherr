@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <title>Weather</title>
+</head>
+<body style="background-color:#1e202b ;">
+    <nav data-bs-target="#navId" class=" navbar navbar-expand-lg " style="background-color:#1e202b ;padding-block: 40px;">
+  <div class="container w-85">
+    <a class="navbar-brand fs-3 text-white d-flex " href="#"><img src="imgs/logo@2x.png" class="me-3" style="width: 60px; height: 37px;" alt=""><h1 class="fs-16 fw-bold">Weather <br><small class="fw-300 fs-10">tagline goes here</small></h1></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto  mb-lg-0" style="font-weight: 400;">
+        <li class="nav-item rounded-pill">
+          <a class=" a1 nav-link active text-white  fs-14 " aria-current="page" href="#Home">Home</a>
+        </li>
+        <li class="nav-item rounded-pill">
+          <a  class=" a1 nav-link  text-white  fs-14" aria-current="page" href="">News</a>
+        </li>
+        <li class="nav-item rounded-pill ">
+          <a class=" a1 nav-link  text-white  fs-14" aria-current="page" href="">Live cameras</a>
+        </li>
+        <li class="nav-item rounded-pill">
+          <a class=" a1 nav-link  text-white  fs-14" aria-current="page" href="">Photos</a>
+        </li>
+         <li class=" a1 nav-item rounded-pill">
+          <a class="nav-link text-white  fs-14" href="">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<section>
+  <div class="sec1">
+    <div class="container">
+     <div class="input-group mb-3 w-75 m-auto pt-5 ">
+  <input id="searchInput" oninput="searchb()" type="text" placeholder="Find your location..." class="form-control rounded-pill text-white border-0" style="padding-block: 15px; background-color:#1e202b ;" aria-label="Username" aria-describedby="basic-addon1">
+  <button id="searchBtn" class="btn btn-primary rounded-pill px-5 position-absolute end-0 me-1"style="height: 43px; top:53px ;z-index: 99;">Find</button>
+</div>
+<div class="data position-relative" style="top: 100px;">
+  <div class="row g-0" >
+  </div>
+</div>
+  </div>
+  </div>
+</section>
+<div class="footer pb-5" style="background-color: rgb(50,53,68);">
+  <div class="container d-flex justify-content-between">
+     <div class="input-group " style="width: 60%;">
+  <input type="text" placeholder="Enter your email to subscripe..." class="form-control rounded-pill text-white border-0 position-relative mt-5" style="padding-block: 15px; background-color:#1e202b ;" aria-label="Username" aria-describedby="basic-addon1">
+  <button class="btn btn-primary rounded-pill px-5 position-absolute end-0 me-1"style="height: 43px; top:53px ;z-index: 99;">Subscripe</button>
+     </div>
+  <div class="ics d-flex mt-5">
+    <div class="ic d-flex justify-content-center align-items-center me-2"><i class="fa-brands fa-facebook-f"></i></div>
+    <div class="ic  d-flex justify-content-center align-items-center me-2"><i class="fa-brands fa-twitter"></i></div>
+    <div class="ic  d-flex justify-content-center align-items-center me-2"><i class="fa-brands fa-google-plus-g"></i></div>
+    <div class="ic  d-flex justify-content-center align-items-center me-2"><i class="fa-brands fa-pinterest"></i></div>
+  </div>
+</div>
+<p class="text-white ps-5 mt-4" style="margin-left: 80px;">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+  </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
